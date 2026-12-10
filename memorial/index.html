@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>In loving memory</title>
+<style>
+  :root { --bg:#f6f3ee; --ink:#2b2622; --mut:#7a716a; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#151311; --ink:#efe9e1; --mut:#a69c91; } }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); }
+  iframe { display:block; border:0; width:100%; height:100vh; height:100dvh; }
+  .msg { font-family:Georgia, serif; text-align:center; padding:90px 16px; color:var(--mut); font-size:19px; line-height:1.5; }
+</style>
+</head>
+<body>
+<script>
+  // The private code is after the # so it is never sent to this site or stored in its repository.
+  var code = (location.hash || "").slice(1);
+  if (/^[A-Za-z0-9_-]{12,64}$/.test(code)) {
+    var f = document.createElement("iframe");
+    f.src = "https://knightswatch.tailb6c44b.ts.net/s/" + code + "/";
+    f.title = "In loving memory";
+    f.setAttribute("allow", "fullscreen; autoplay");
+    f.setAttribute("allowfullscreen", "");
+    f.setAttribute("referrerpolicy", "no-referrer");
+    document.body.appendChild(f);
+  } else {
+    var m = document.createElement("div");
+    m.className = "msg";
+    m.textContent = "This link looks incomplete. Please open the full link you were sent.";
+    document.body.appendChild(m);
+  }
+</script>
+</body>
+</html>
